@@ -1,0 +1,2 @@
+* vérifier si la passerelle gère une exception modbus 11 "gateway target device failed to respond" dans le cas d'un message de broadcast (adresse 00, write only)
+* harmoniser la gestion du wifi avec mes habitudes 
